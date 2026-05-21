@@ -1,0 +1,71 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code settings
+.vscode/
+
+# PyCharm settings
+.idea/
+
+# Mac system files
+.DS_Store
+
+# Windows system files
+Thumbs.db
+
+# Environment variables
+.env
+
+# Model files (optional if too large)
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+
+# Dataset files (optional if large/private)
+data/
+datasets/
+*.csv
+
+# Logs
+*.log
+
+# Build files
+build/
+dist/
+
+# Flask cache
+instance/
+.webassets-cache
+
+# Temporary files
+*.tmp
+*.temp
+
+# SQLite database
+*.db
+
+# Coverage reports
+.coverage
+htmlcov/
+
+# Node modules (if frontend included)
+node_modules/
+
+# Uploaded files
+uploads/
+
+# Generated files
+output/
+results/
